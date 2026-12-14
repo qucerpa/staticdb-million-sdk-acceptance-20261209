@@ -2,10 +2,10 @@
   "format": 2,
   "projectId": "prj_million_sdk_acceptance",
   "projectName": "StaticDB 双百万全类型 SDK 验收",
-  "version": "v2026.12.14-1",
-  "buildId": "bld_01M9SNA6KGVH9MR6C0QFQVN66P",
+  "version": "v2026.12.14-dynamic-channel",
+  "buildId": "bld_million_dynamic_mxnc5sxt",
   "manifest": "m/manifest.json",
-  "manifestHash": "f69ad6e51c8094b87a2c60bb0de57601ba57a107d0185592f1c2b2f732758aa8",
+  "manifestHash": "0d0cc8af8f373a2f5d74789c4def2e907067b6a66c2321fb9c0ccf5305e26452",
   "publicKeyFingerprint": "10c433ff09ee4c42f53c33677cbbdaa33ab39a8ffbe09ecd8323ea6b824322fc",
   "bootstraps": [
     {
@@ -2134,5 +2134,5 @@
     }
   ],
   "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAoSUxSBJPfsz2p4UWCBeDvagTgcwJVdmI3ewYSc+z6tA=\n-----END PUBLIC KEY-----\n",
-  "signature": "6a713e0c7e71d63d7f7266d88704f41530dad97b3dee63977012541da74497bb02a89b3e46ca3ebeb7c44a7255ae5520f78634710a327ea4ed9056048bc50301"
+  "signature": "28059b95210cb1eff4df3e39606829ba717fd6b8ffb955951a35ae4fdeda5b6e54b311230880864fb4a19bd505877636ec1f58ad78215614afaf45aa0898850f"
 }

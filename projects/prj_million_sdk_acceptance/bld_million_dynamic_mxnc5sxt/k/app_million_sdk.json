@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "projectId": "prj_million_sdk_acceptance",
+  "buildId": "bld_million_dynamic_mxnc5sxt",
+  "appId": "app_million_sdk",
+  "appKeyHash": "90d7e4f6e2a71d0c5742b61d57b502030e13e43d556509446c2698727d4ee98f",
+  "keys": [
+    {
+      "databaseId": "db_million_a",
+      "algorithm": "AES-256-GCM",
+      "iv": "ju48ECp5_vn-UfWj",
+      "ciphertext": "nlbymx0a6n6hPUqwQ-PJXCQ7EAxQc-2Cf_DEWoX18buF8_qQsbWsiEiMlNoOp7zd"
+    },
+    {
+      "databaseId": "db_million_b",
+      "algorithm": "AES-256-GCM",
+      "iv": "eDT2CSy4NtsXQeQd",
+      "ciphertext": "hMeD3uDtAsIx1VCLH9tdxxccxcPu0ywDfcY0BW_8hwATDJ3vYV5x0Vjecp2Rxj3q"
+    }
+  ]
+}

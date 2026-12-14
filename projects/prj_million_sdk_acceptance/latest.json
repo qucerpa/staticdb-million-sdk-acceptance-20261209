@@ -1,7 +1,14 @@
 {
-  "format": 2,
+  "format": 3,
   "projectId": "prj_million_sdk_acceptance",
-  "buildId": "bld_01M9SNA6KGVH9MR6C0QFQVN66P",
-  "version": "v2026.12.14-1",
-  "entryHash": "9a7f5a6bae810706edb39db49645640c40eae033422ae881d87bdb38ddf313a1"
+  "channelId": "production",
+  "sequence": 1,
+  "buildId": "bld_million_dynamic_mxnc5sxt",
+  "version": "v2026.12.14-dynamic-channel",
+  "entryHash": "5e9efba1f910f7d64eedd29a1f5ccce9a1de31b012bedaaf5e4f9af0f92059c3",
+  "readerFormat": 1,
+  "publishedAt": "2026-12-14T14:00:06.589Z",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAoSUxSBJPfsz2p4UWCBeDvagTgcwJVdmI3ewYSc+z6tA=\n-----END PUBLIC KEY-----\n",
+  "publicKeyFingerprint": "10c433ff09ee4c42f53c33677cbbdaa33ab39a8ffbe09ecd8323ea6b824322fc",
+  "signature": "81b907ff8048525c0f0fb061e84da03775abdc6fa7750773fa7cfe2bf501cc0d69b8d6c334f89a0f13d3707bc25e93db8af6144165bd9fe2a4f4450fa290d105"
 }

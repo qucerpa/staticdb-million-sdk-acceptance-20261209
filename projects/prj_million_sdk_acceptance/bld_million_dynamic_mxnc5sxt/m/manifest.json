@@ -1,16 +1,16 @@
 {
-  "format": 5,
+  "format": 6,
   "projectId": "prj_million_sdk_acceptance",
   "projectName": "StaticDB 双百万全类型 SDK 验收",
-  "version": "v2026.12.14-1",
-  "buildId": "bld_01M9SNA6KGVH9MR6C0QFQVN66P",
-  "builtAt": "2026-12-14T06:54:46.921Z",
+  "version": "v2026.12.14-dynamic-channel",
+  "buildId": "bld_million_dynamic_mxnc5sxt",
+  "builtAt": "2026-12-14T13:56:17.094Z",
   "algorithm": "AES-256-GCM",
   "chunkSize": 500,
-  "totalBytes": 1121585714,
-  "newBytes": 962312,
+  "totalBytes": 1121586611,
+  "newBytes": 963209,
   "indexBytes": 219885576,
-  "manifestBytes": 962312,
+  "manifestBytes": 962568,
   "recordLocator": {
     "format": 1,
     "buckets": 256,
@@ -8726,6 +8726,12 @@
             "includeMetadata": false
           }
         ]
+      },
+      "bindings": {},
+      "wrapSalt": "gU696Lewp9pqD9DTFyew1LyNcqwaAey9iVMvbnddRd4",
+      "keyEnvelope": {
+        "path": "k/app_million_sdk.json",
+        "hash": "08015632209c241130d9b014a5c1f159e1e9d7f4c37df0a47e416fa2cb689501"
       }
     }
   ]
